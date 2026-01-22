@@ -1,0 +1,12 @@
+name: Data_Dashboard
+title: Data_Dashboard
+username: norahnatarajan
+account: norahnatarajan
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16486790
+bundleId: 11480727
+url: https://norahnatarajan.shinyapps.io/Data_Dashboard/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
